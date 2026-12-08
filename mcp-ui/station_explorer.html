@@ -8,14 +8,17 @@
       body {
         margin: 0;
         padding: 12px;
-        background: #ffffff;
-        color: #1f2328;
-        font-family: system-ui, -apple-system, sans-serif;
+        background: var(--color-background-primary, #ffffff);
+        color: var(--color-text-primary, #1f2328);
+        font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
         font-size: 13px;
         line-height: 1.5;
       }
       * {
         box-sizing: border-box;
+      }
+      button {
+        font: inherit;
       }
     </style>
   </head>
