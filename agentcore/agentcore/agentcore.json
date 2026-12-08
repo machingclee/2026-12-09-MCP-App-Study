@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.agentcore.aws.dev/v1/agentcore.json",
+  "name": "mcpAppDemo",
+  "version": 1,
+  "managedBy": "CDK",
+  "tags": {
+    "agentcore:created-by": "agentcore-cli",
+    "agentcore:project-name": "mcpAppDemo"
+  },
+  "runtimes": [
+    {
+      "name": "McpAppDemoAgent",
+      "build": "CodeZip",
+      "entrypoint": "main.py",
+      "codeLocation": "app/McpAppDemoAgent/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "protocol": "AGUI",
+      "envVars": [
+        {
+          "name": "OTEL_SDK_DISABLED",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "name": "McpAppDemoMcp",
+      "build": "CodeZip",
+      "entrypoint": "mcp_main.py",
+      "codeLocation": "app/McpAppDemoAgent/",
+      "runtimeVersion": "PYTHON_3_12",
+      "networkMode": "PUBLIC",
+      "protocol": "MCP",
+      "envVars": [
+        {
+          "name": "OTEL_SDK_DISABLED",
+          "value": "true"
+        }
+      ]
+    }
+  ],
+  "memories": [],
+  "knowledgeBases": [],
+  "credentials": [],
+  "evaluators": [],
+  "onlineEvalConfigs": [],
+  "agentCoreGateways": [],
+  "policyEngines": []
+}

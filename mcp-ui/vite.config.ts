@@ -6,7 +6,7 @@ import path from 'node:path';
 export default defineConfig({
   plugins: [react(), viteSingleFile()],
   build: {
-    outDir: path.resolve(__dirname, '../mcp-server/ui_dist'),
+    outDir: path.resolve(__dirname, '../agentcore/app/McpAppDemoAgent/ui_dist'),
     emptyOutDir: false,
     cssCodeSplit: false,
     assetsInlineLimit: 100_000_000,

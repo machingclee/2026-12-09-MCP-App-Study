@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "McpAppDemoAgent"
+version = "0.1.0"
+description = "Dual-runtime AgentCore project (AG-UI Strands Agent + FastMCP) sharing one MCP App bundle"
+requires-python = ">=3.12"
+dependencies = [
+    "ag-ui-strands>=0.1.7",
+    "ag-ui-protocol>=0.1.10",
+    "bedrock-agentcore>=1.9.1",
+    "fastapi>=0.115.12",
+    "httpx>=0.27.0",
+    "mcp>=1.23.0,<2",
+    "openai>=2.0.0",
+    "python-dotenv>=1.1.0",
+    "strands-agents>=1.15.0",
+    "uvicorn>=0.34.3",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
