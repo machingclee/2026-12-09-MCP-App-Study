@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.local
+dist/
+frontend/dist/
+bff/dist/
+agentcore/agentcore/.cache/
+agentcore/agentcore/.cli/
+agentcore/agentcore/cdk/cdk.out/
