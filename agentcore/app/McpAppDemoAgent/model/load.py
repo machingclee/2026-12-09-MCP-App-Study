@@ -7,8 +7,8 @@ import os
 import uuid
 from typing import Any, AsyncIterable
 
+from strands.models import OpenAIModel
 from strands.models.model import Model
-from strands.models.openai import OpenAIModel
 from strands.types.content import Messages
 from strands.types.streaming import StreamEvent
 from strands.types.tools import ToolChoice, ToolSpec
