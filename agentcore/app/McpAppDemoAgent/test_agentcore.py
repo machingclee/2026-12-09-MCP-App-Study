@@ -8,8 +8,6 @@ import os
 import sys
 from pathlib import Path
 
-os.environ["DEMO_MOCK_MODEL"] = "1"
-
 from fastapi.testclient import TestClient
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client

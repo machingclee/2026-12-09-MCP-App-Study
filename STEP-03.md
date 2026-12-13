@@ -33,4 +33,4 @@ cd agentcore/app/McpAppDemoAgent
 uv run python mcp_main.py
 ```
 
-> By default, `model/load.py` uses `LocalDemoModel` (a deterministic Strands `Model` subclass) so you can test the full Strands -> AG-UI `ACTIVITY_SNAPSHOT` pipeline with zero API keys. Set `OPENAI_API_KEY` or `DEEPSEEK_API_KEY` in `agentcore/agentcore/.env.local` to use a live LLM.
+> Copy `agentcore/agentcore/.env.local.example` to `agentcore/agentcore/.env.local` and set `DEEPSEEK_API_KEY` (or `OPENAI_API_KEY`) before running `main.py` or `test_agentcore.py`.
